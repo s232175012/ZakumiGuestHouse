@@ -1,0 +1,185 @@
+:root {
+  --white: #FFFFFF;
+  --green: #2E5A3C;
+  --brown: #8B5A3C;
+  --light-green: #F4F8F5;
+  --text: #333;
+}
+
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+  font-family: Arial, sans-serif; 
+}
+
+body { 
+  color: var(--text); 
+  line-height: 1.6; 
+}
+
+section { 
+  padding: 60px 20px; 
+  max-width: 1000px; 
+  margin: auto; 
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(rgba(46,90,60,0.6), rgba(46,90,60,0.6)), url('https://via.placeholder.com/1200x600') center/cover;
+  color: var(--white);
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 { 
+  font-size: 2.5rem; 
+  margin-bottom: 15px; 
+}
+
+.hero p { 
+  font-size: 1.2rem; 
+  margin-bottom: 30px; 
+}
+
+.btn {
+  background: var(--green);
+  color: white;
+  padding: 15px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover { 
+  background: #23462f; 
+}
+
+/* Rooms */
+.rooms { 
+  background: var(--light-green); 
+}
+
+.rooms h2 { 
+  text-align: center; 
+  color: var(--green); 
+  margin-bottom: 40px; 
+  font-size: 2rem; 
+}
+
+.room-grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+  gap: 25px; 
+}
+
+.room-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  border-top: 4px solid var(--brown);
+}
+
+.room-card img { 
+  width: 100%; 
+  height: 200px; 
+  object-fit: cover; 
+}
+
+.room-card div { 
+  padding: 20px; 
+}
+
+.room-card h3 { 
+  color: var(--green); 
+  margin-bottom: 8px; 
+}
+
+.price { 
+  font-size: 1.5rem; 
+  color: var(--brown); 
+  font-weight: bold; 
+  margin: 10px 0; 
+}
+
+.btn-brown { 
+  background: var(--brown); 
+  padding: 10px 20px; 
+  font-size: 0.9rem; 
+}
+
+.btn-brown:hover { 
+  background: #6f472f; 
+}
+
+/* Why Us */
+.why h2 { 
+  text-align: center; 
+  color: var(--green); 
+  margin-bottom: 40px; 
+  font-size: 2rem; 
+}
+
+.features { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+  gap: 30px; 
+  text-align: center; 
+}
+
+.feature h3 { 
+  color: var(--green); 
+  margin: 10px 0; 
+}
+
+/* Map */
+.map { 
+  background: var(--light-green); 
+}
+
+.map h2 { 
+  text-align: center; 
+  color: var(--green); 
+  margin-bottom: 20px; 
+}
+
+.map-address {
+  text-align: center; 
+  margin-top: 15px;
+}
+
+/* Footer */
+footer { 
+  background: var(--brown); 
+  color: white; 
+  text-align: center; 
+  padding: 30px 20px; 
+}
+
+footer a { 
+  color: white; 
+  text-decoration: none; 
+}
+
+.copyright {
+  margin-top: 15px; 
+  font-size: 0.9rem;
+}
+
+/* Sticky WhatsApp button */
+.whatsapp-sticky {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  z-index: 999;
+}
